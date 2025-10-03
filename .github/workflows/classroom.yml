@@ -19,4 +19,4 @@ jobs:
       - name: Maven build
         run: mvn -B clean package -DskipTests
       - name: Run tests
-        run: mvn -B clean test
+        run: mvn -B test
